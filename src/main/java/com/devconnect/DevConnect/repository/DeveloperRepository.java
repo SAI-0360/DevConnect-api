@@ -84,4 +84,8 @@ public interface DeveloperRepository extends JpaRepository<Developer, Long> {
 
     boolean existsByEmailOrPhoneNumber(String email, String phoneNumber);
 
+    Optional<Developer> findByLinkedInURL(String linkedInURL);
+
+    Optional<Developer> findByGithubInURL(String githubInURL);
+
 }
